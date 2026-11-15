@@ -1,4 +1,7 @@
-# 🛸 Swarm Nav Mesh (Autonomous Drone Swarm Telemetry & Navigation Mesh)
+# Swarm Nav Mesh | ROS 2 Autonomous Drone Swarm Simulation and Peer-to-Peer Telemetry
+
+Swarm Nav Mesh is a robotics software project for simulating coordinated UAV swarms and decentralized navigation telemetry. Its documented capabilities include 3D flocking behavior, collision-avoidance models, UDP peer-to-peer messaging, waypoint trajectories, and geofence logic, with ROS 2 integration. Use the simulation and tests for research only; validate hardware, communications, and flight-safety systems separately before any real-world deployment.
+
 
 [![CI / Swarm Mesh Test Suite](https://github.com/ER-brocode/swarm-nav-mesh/actions/workflows/ci.yml/badge.svg)](https://github.com/ER-brocode/swarm-nav-mesh/actions/workflows/ci.yml)
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
